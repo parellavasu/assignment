@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments Data Table</title>
+    <link rel="stylesheet" href="assignment.css">
+</head>
+<body>
+
+    <h2>Search Comments</h2>
+    
+    <!-- We must ensure the ID is exactly "searchInput" -->
+    <input type="text" id="searchInput" placeholder="Search by name OR email..." size="50">
+    <br><br>
+
+    <table border="1" id="dataTable" style="width: 100%; text-align: left;">
+        <thead>
+            <tr>
+                <th>Post ID</th>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Body</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody">
+            <!-- Data will be populated here -->
+        </tbody>
+    </table>
+
+    <script src="assignment.js"></script>
+</body>
+</html>
+        
